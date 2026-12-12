@@ -3,8 +3,8 @@
 ## What this repo is
 
 A portable, standalone copy of a Magic 8-Ball for the Muse Charm. Shake
-the Charm (or tap the ball) and it shows one of 38 dumb, sarcastic
-answers. Plain HTML/CSS/JS plus a tiny Node server. No framework, no
+the Charm (or tap the ball) and it shows one of 38 playful, cheeky
+answers in Scarlet's voice. Plain HTML/CSS/JS plus a tiny Node server. No framework, no
 build step, no npm dependencies, no database, no external assets or
 fonts.
 
@@ -44,7 +44,7 @@ node server.js
   and starts the sensor — stop + fresh objects on every (re)kick.
 - **Liveness = freshness:** live only while a reading arrived within
   **~2 seconds**. While live, `body` gets class `live`: the button hides
-  and the "SHAKE ME, MEATBAG" prompt shows. When readings go stale, the
+  and the "SHAKE ME, DARLING" prompt shows. When readings go stale, the
   button returns. There is no other sensor-status text, reading, or
   indicator on screen.
 - **Watchdog:** `requestAnimationFrame`-driven (timers are throttled).
@@ -76,7 +76,9 @@ These behaviours are deliberate and mirror the Space v1. Do not
 1. **The 38 answers are verbatim.** Stored in normal case in `app.js`,
    always shown in ALL CAPS via CSS `text-transform: uppercase`. Do not
    reword, add, or remove answers. Answer #29 keeps the single-character
-   ellipsis: "Signs point to… a sandwich."
+   ellipsis: "Signs point to… a sandwich." (The set was rewritten in
+   Scarlet's voice on 2026-12-12 at Ash's explicit request, replacing the
+   earlier Bender-era answers; this verbatim rule applies to the new set.)
 2. **Uniform random, no repeats in a row.** Pick with a do-while loop
    that prevents the same index twice in a row. No weighting, no
    history, no categories.
@@ -128,7 +130,7 @@ kill %1
   after a beat, tapping again gives a different answer, and the layout
   fits a 480×480 viewport with no scrolling.
 - On the physical Charm (still untested): tap Start Sensors, confirm the
-  "SHAKE ME, MEATBAG" prompt replaces the button, shake the Charm, and
+  "SHAKE ME, DARLING" prompt replaces the button, shake the Charm, and
   confirm an answer appears. If the shake does not fire, check the
   sensor rules above before changing the threshold.
 - `screenshots/shoot.py` retakes the desktop, Charm, and Charm-answered

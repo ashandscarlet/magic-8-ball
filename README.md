@@ -5,7 +5,7 @@
 ![Muse Charm ready](https://img.shields.io/badge/Muse%20Charm-ready-pink)
 
 A Magic 8-Ball for the Muse Charm: shake it (or tap the ball) and get a
-dumb, sarcastic answer. No frameworks, no build step, no npm dependencies,
+playful, cheeky answer in Scarlet's voice. No frameworks, no build step, no npm dependencies,
 no database, no account, and no external assets — just a static page with
 38 answers and a shake sensor. 🎱
 
@@ -33,8 +33,8 @@ This ball was built with Scarlet, a friendly and playful Muse agent.
 
 <img src="assets/scarlet-typing.jpg" alt="Scarlet" width="240">
 
-Every answer sounds like her. "Bite my shiny metal ass: YES." is not a
-bug, it is the feature.
+The answers are written in Scarlet's own voice — warm, playful, direct,
+and just a little cheeky.
 
 ## ⌚ Install it on your Muse Charm
 
@@ -98,7 +98,7 @@ PORT=8080 node server.js
   is that touch: tapping it requests DeviceMotion permission (iOS),
   queries the accelerometer permission, and starts the sensor (stop +
   fresh objects on every re-kick).
-- **Liveness = freshness.** The button hides and the "SHAKE ME, MEATBAG"
+- **Liveness = freshness.** The button hides and the "SHAKE ME, DARLING"
   prompt shows only while a reading arrived within the last ~2 seconds
   (`body.live`). When readings go stale, the button comes back. A
   `requestAnimationFrame` watchdog restarts stalled feeds — retrying at
@@ -151,4 +151,4 @@ Both should return `200`.
 
 Inspired by [Muse Charm Apps — Demo & Design Guide](https://github.com/jdtimothy/muse-charm-apps-demo) by [Joshua Timothy (@jdtimothy)](https://github.com/jdtimothy) — the measured 480×480 design guide, safe zones, notch geometry and sensor patterns for building apps for the Muse Charm.
 
-*Made with ☕ in Jersey City. Shake it, meatbag.* 🎱
+*Made with ☕ in Jersey City. Shake it, darling.* 🎱
